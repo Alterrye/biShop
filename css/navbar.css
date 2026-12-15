@@ -1,0 +1,44 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    padding: 0px 280px;
+    border-bottom: 2px solid #c2c2c270;
+    background-color: white;
+}
+
+
+.navLinks {
+    display: flex;
+    gap: 24px;
+}
+
+.navLinks a {
+    color: #262626;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.navLinks a:hover:not(.cButton) {
+    color: black;
+    text-decoration: underline;
+} 
+
+.navLinks li {
+    list-style: none;
+}
+
+.cButton {
+    border: 2px solid #282828;
+    border-radius: 99px;
+    padding: 6px 10px;
+}
+
+.cButton:hover {
+    background-color: black;
+    color: white;
+}

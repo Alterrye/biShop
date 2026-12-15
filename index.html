@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>biSHOP</title>
+    <link rel="icon" type="image" href="/images/icon.png">
+    <!--FONTAWESOME-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <!--FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+    <!--CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/review.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+    <!--NAVBAR-->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home">
+                <img src="images/biSHOP-logo.png" alt="biSHOP">
+            </a>
+        </div>
+
+        <ul class="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!--HERO-->
+    <section id="home">
+        <div class="heroTitle">
+            <h6>Find your best</h6>
+            <p>chess pieces</p>
+        </div>
+        <div class="heroSub">
+            <p><strong>Premium</strong>, tournament-standard, handcrafted chess equipment for <strong>masters</strong>
+            </p>
+        </div>
+        <div class="hButtonc">
+            <div class="hButton">
+                <a href="#product">Check our product</a>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+        </div>
+        <div class="heroImg">
+            <img src="images/hero-img.png" alt="chess image">
+        </div>
+    </section>
+
+    <!--ABOUT-->
+    <section id="about">
+        <div class="aboutContainer">
+            <div class="aboutTitle">
+                <h1>CRAFTED FOR EVERY MOVE</h1>
+            </div>
+            <div class="chessPattern">
+                <span class="box"></span>
+                <span class="box"></span>
+                <span class="box"></span>
+                <span class="box"></span>
+            </div>
+        </div>
+        <div class="aboutDesc">
+            <p>
+                "Founded by chess enthusiasts. Dedicated to bringing timeless craftsmanship to modern players. Every
+                piece in our collection is selected for its balance, durability, and classic aesthetic—helping
+                players of all levels experience the game at its finest".
+            </p>
+        </div>
+
+        <div class="infoContainer">
+
+            <div class="infoCard">
+                <div class="infoImg">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+
+                <div class="infoText">
+                    <h6>FIDE TOURNAMENT STANDART</h6>
+                    <p>Proportions in accordance with official tournament regulations.</p>
+                </div>
+            </div>
+
+            <div class="infoCard">
+                <div class="infoImg">
+                    <i class="fa-solid fa-chess-rook"></i>
+                </div>
+
+                <div class="infoText">
+                    <h6>COMFORTABLE FOR MOVEMENT</h6>
+                    <p>Easy to slide, yet it won’t easily shift or fall over if bumped.</p>
+                </div>
+            </div>
+
+            <div class="infoCard">
+                <div class="infoImg">
+                    <i class="fa-solid fa-chess-board"></i>
+                </div>
+
+                <div class="infoText">
+                    <h6>DURABLE AND LONG LASTING</h6>
+                    <p>Made from sturdy material that does not fade easily, ensuring long-term use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--PRODUCT-->
+    <section id="product">
+        <div class="productTitle">
+            <h1>OUR COLLECTION</h1>
+        </div>
+
+        <div class="productContainer">
+
+            <div class="productCard">
+                <div class="productInfo">
+                    <img src="images/produk1.png">
+                    <div class="productName">
+                        CLASSIC WOODEN CHESS
+                    </div>
+                    <div class="price">
+                        US$20
+                    </div>
+                </div>
+                <button class="pButton" data-name="Classic Wooden Chess" data-price="20" onclick="openOrderModal(this)">
+                    <p>ORDER NOW</p>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="productCard">
+                <div class="productInfo">
+                    <img src="images/produk2.png">
+                    <div class="productName">
+                        PREMIUM GLASS CHESS
+                    </div>
+                    <div class="price">
+                        US$40
+                    </div>
+                </div>
+                <button class="pButton" data-name="Premium Glass Chess" data-price="40" onclick="openOrderModal(this)">
+                    <p>ORDER NOW</p>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="productCard">
+                <div class="productInfo">
+                    <img src="images/produk3.png">
+                    <div class="productName">
+                        MAGNETIC TRAVEL CHESS
+                    </div>
+                    <div class="price">
+                        US$10
+                    </div>
+                </div>
+                <button class="pButton" data-name="Magnetic Travel Chess" data-price="10"
+                    onclick="openOrderModal(this)">
+                    <p>ORDER NOW</p>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!--REVIEW-->
+    <section id="review">
+        <div class="reviewTitle">
+            <h1>TRUSTED BY PLAYERS</h1>
+            <p>SOCIAL PROOF</p>
+        </div>
+        <div class="reviewContainer">
+
+            <div class="reviewCard">
+                <p class="reviewText">
+                    "Honestly, the weight and balance on these pieces are spot on. It feels just like playing on a
+                    proper tournament board—clean, solid, and zero distractions when you're in a long endgame."
+                </p>
+                <div class="reviewProfile">
+                    <img src="images/magnus.png" class="review">
+                    <div class="reviewName">
+                        <h6>Magnus Carlsen</h6>
+                        <p>World #1 Chess Player</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviewCard">
+                <p class="reviewText">
+                    "Wait, these pieces actually stay put when you're premoving in a crazy time scramble. The grip is
+                    super clean, the weighting is legit, yeah—definitely a W set for fast games.""
+                </p>
+                <div class="reviewProfile">
+                    <img src="images/hikaru.jpg" class="review">
+                    <div class="reviewName">
+                        <h6>Hikaru Nakamura</h6>
+                        <p>World #2 Chess Player</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviewCard">
+                <p class="reviewText">
+                    "Look at the craftsmanship on this set—and when you finally sacrifice... THE ROOOOOOK!!—you want a
+                    piece that slams onto the board with pure authority. 10/10, no notes."
+                </p>
+                <div class="reviewProfile">
+                    <img src="images/gotham.jpg" class="review">
+                    <div class="reviewName">
+                        <h6>GothamChess</h6>
+                        <p>Internet Chess Teacher</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contactBanner">
+            <img src="images/contact-banner.png">
+            <div class="contactTitle">
+                <h1>HAVE ANY QUESTIONS?</h1>
+            </div>
+            <div class="contactSub">
+                <p>Need help choosing the right set or placing a custom order? Chat directly with our team</p>
+            </div>
+            <button class="contactButton" onclick="sendToWhatsApp()">
+                CONTACT US
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!--FOOTER-->
+    <footer id="footer">
+        <div class="footerContainer">
+            <div class="colTop">
+                <img src="images/logo-footer.png">
+                <ul class="footerLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#product">Product</a></li>
+                    <li><a href="https://api.whatsapp.com/send/?phone=6281353055461&text&type=phone_number&app_absent=0"
+                            target="_blank">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="colBottom">
+                <div class="line"></div>
+                <p>biSHOP © Copyright 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--MODAL-->
+    <div class="modalOverlay" id="waModal" onclick="closeOnOverlay(event)">
+        <div class="modalBox">
+
+            <div class="modalHeader">
+                <div class="modalTitle">
+                    <p>ORDER VIA WHATSAPP</p>
+                </div>
+                <button class="closeButton" onclick="closeOrderModal()">X</button>
+            </div>
+
+            <div class="modalBody">
+                <div class="productModalInfo">
+                    <span class="fieldLabel">PRODUCT / SERVICE</span>
+                    <h6 class="modalProductName" id="productName">CHESS NAME</h6>
+                    <p class="modalProductPrice" id="productPrice">US$00</p>
+                </div>
+
+                <div class="formRow">
+                    <div>
+                        <label class="fieldLabel">SET COUNT</label>
+                        <input type="number" id="inputQty" class="formInput" value="1" min="1"
+                            oninput="updatePreview()">
+                    </div>
+
+                    <div>
+                        <label class="fieldLabel">ADRESS</label>
+                        <input type="text" id="inputCity" class="formInput" placeholder="Example: New York"
+                            oninput="updatePreview()">
+                    </div>
+                </div>
+
+                <div class="formGroup">
+                    <label class="fieldLabel">ADDITIONAL NOTES (OPTIONAL)</label>
+                    <input type="text" id="inputNote" class="formInput" placeholder="Example: Add extra queen"
+                        oninput="updatePreview()">
+                </div>
+
+                <div class="previewBox">
+                    <div class="previewTitle">AUTOMATIC MESSAGE PREVIEW:</div>
+                    <pre class="previewText" id="messagePreview"></pre>
+                </div>
+
+                <div class="modalActions">
+                    <button class="submitButton" onclick="sendToWhatsApp()">Continue to WhatsApp</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

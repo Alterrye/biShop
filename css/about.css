@@ -1,0 +1,143 @@
+#about {
+    margin-top: 20vh;
+    scroll-margin-top: 15vh;
+}
+
+.aboutContainer {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 280px;
+}
+
+.aboutTitle {
+    font-weight: bolder;
+    font-size: 2rem;
+    max-width: 30vw;
+    padding-bottom: 10vh;
+    color: black;
+    animation-name: slideUpAnimation2;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
+    animation-timeline: view();
+}
+
+.aboutDesc {
+    font-size: 3rem;
+    display: flex;
+    margin: 0 280px;
+    color: #282828;
+    text-align: justify;
+    animation-name: slideUpAnimation2;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
+    animation-timeline: view();
+}
+
+.chessPattern {
+    --box-size: 60px;
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    grid-template-rows: repeat(2, 80px);
+    pointer-events: none;
+    animation-name: slideUpAnimation2;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: both;
+    animation-timeline: view();
+}
+
+.chessPattern .box {
+    background-color: #282828
+}
+
+.chessPattern .box:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.chessPattern .box:nth-child(2) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.chessPattern .box:nth-child(3) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.chessPattern .box:nth-child(4) {
+    grid-column: 4;
+    grid-row: 2;
+}
+
+.infoContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2vw;
+    padding-top: 10vh;
+}
+
+.infoCard {
+    width: 430px;
+    height: 140px;
+    background-color: #ececf5;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+    transition: transform 0.25s;
+    
+}
+
+.infoImg {
+    width: 60px;
+    font-size: 40px;
+    color: #282828;
+}
+
+.infoText h6 {
+    color: #282828;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.infoText p {
+    color: #787878;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.infoCard:hover {
+    rotate: 1.5deg;
+    transform: translateY(-8px);
+    box-shadow: 0px 2px 4px #00000025;
+}
+
+@keyframes slideUpAnimation2 {
+    0% {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

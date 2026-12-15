@@ -1,0 +1,396 @@
+@media (max-width: 1024px) {
+    .contact {
+        margin: 110px 0;
+    }
+
+    .contactBanner {
+        margin: 0 40px;
+    }
+
+    .contactBanner img {
+        height: 320px;
+        border-radius: 24px;
+    }
+
+    .contactTitle {
+        top: 40px;
+        left: 24px;
+        right: 24px;
+        font-size: 1.6rem;
+    }
+
+    .contactSub {
+        top: 110px;
+        left: 24px;
+        width: 55%;
+        font-size: 1.2rem;
+    }
+
+    .contactButton {
+        bottom: 32px;
+        left: 24px;
+        width: 210px;
+        height: 48px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contactBanner {
+        margin: 0 24px;
+    }
+
+    .contactBanner img {
+        height: 320px;
+    }
+
+    .contactTitle {
+        top: 32px;
+        left: 20px;
+        right: 20px;
+        font-size: 1.4rem;
+    }
+
+    .contactSub {
+        top: 96px;
+        left: 20px;
+        width: 80%;
+        font-size: 1.1rem;
+    }
+
+    .contactButton {
+        bottom: 28px;
+        left: 20px;
+        width: 200px;
+        height: 48px;
+        font-size: 1.1rem;
+    }
+
+    .navbar {
+        height: auto;
+        min-height: 72px;
+        padding: 12px 24px;
+        gap: 16px;
+    }
+
+    .logo {
+        flex: 0 0 100px;
+    }
+
+    .logo img {
+        height: auto;
+        object-fit: contain;
+    }
+
+    .navLinks {
+        justify-content: flex-end;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 16px;
+    }
+
+    .navLinks a {
+        font-size: 16px;
+    }
+
+    .heroTitle,
+    .heroImg,
+    .aboutContainer,
+    .aboutDesc,
+    .productTitle,
+    .reviewTitle {
+        margin-right: 32px;
+        margin-left: 32px;
+    }
+
+    .heroTitle h6,
+    .heroTitle p {
+        font-size: clamp(4rem, 12vw, 7rem);
+    }
+
+    .heroTitle p {
+        margin-top: -4vh;
+    }
+
+    .heroSub {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+
+    .heroSub p {
+        width: 100%;
+        margin-top: 0;
+        font-size: 1.25rem;
+    }
+
+    .aboutTitle {
+        max-width: 50%;
+        font-size: 1.5rem;
+        padding-bottom: 6vh;
+    }
+
+    .chessPattern {
+        grid-template-columns: repeat(4, 48px);
+        grid-template-rows: repeat(2, 48px);
+    }
+
+    .aboutDesc {
+        font-size: 2rem;
+    }
+
+    .infoContainer,
+    .productContainer,
+    .reviewContainer {
+        gap: 20px;
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .infoCard,
+    .productCard,
+    .reviewCard {
+        width: min(100%, 430px);
+    }
+
+    .reviewCard {
+        height: auto;
+        min-height: 230px;
+        padding-bottom: 24px;
+    }
+
+    .footerContainer {
+        width: 100%;
+    }
+
+    .line {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact {
+        margin: 80px 0;
+    }
+
+    .contactBanner {
+        margin: 0 16px;
+    }
+
+    .contactBanner img {
+        height: 300px;
+        border-radius: 20px;
+    }
+
+    .contactTitle {
+        top: 24px;
+        left: 16px;
+        right: 16px;
+        font-size: 1.1rem;
+    }
+
+    .contactSub {
+        top: 116px;
+        left: 16px;
+        right: 16px;
+        width: auto;
+        font-size: 0.95rem;
+    }
+
+    .contactButton {
+        bottom: 20px;
+        left: 16px;
+        width: 170px;
+        height: 44px;
+        font-size: 1rem;
+    }
+
+    .navbar {
+        padding: 12px 16px;
+        gap: 8px;
+    }
+
+    .logo {
+        flex-basis: 76px;
+    }
+
+    .navLinks {
+        gap: 8px 10px;
+    }
+
+    .navLinks a {
+        font-size: 13px;
+    }
+
+    .cButton {
+        border-width: 1px;
+        padding: 4px 7px;
+    }
+
+    .heroTitle,
+    .heroImg,
+    .aboutContainer,
+    .aboutDesc,
+    .productTitle,
+    .reviewTitle {
+        margin-right: 16px;
+        margin-left: 16px;
+    }
+
+    .heroTitle {
+        padding-top: 6vh;
+    }
+
+    .heroTitle h6,
+    .heroTitle p {
+        font-size: clamp(3rem, 14vw, 4.5rem);
+    }
+
+    .heroTitle p {
+        margin-top: -2vh;
+    }
+
+    .heroSub {
+        padding: 0 20px;
+    }
+
+    .heroSub p {
+        font-size: 1rem;
+    }
+
+    .hButtonc {
+        padding: 24px 16px 40px;
+    }
+
+    .hButton {
+        width: min(100%, 270px);
+        font-size: 1.2rem;
+    }
+
+    .heroImg img {
+        border-radius: 20px;
+    }
+
+    #about,
+    #product {
+        margin-top: 12vh;
+    }
+
+    .aboutContainer {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .aboutTitle {
+        max-width: 65%;
+        font-size: 1.2rem;
+        padding-bottom: 5vh;
+    }
+
+    .chessPattern {
+        grid-template-columns: repeat(4, 24px);
+        grid-template-rows: repeat(2, 24px);
+    }
+
+    .aboutDesc {
+        font-size: 1.4rem;
+        text-align: left;
+    }
+
+    .infoContainer,
+    .productContainer,
+    .reviewContainer {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .infoContainer {
+        padding-top: 6vh;
+    }
+
+    .infoCard {
+        height: auto;
+        min-height: 120px;
+        padding: 16px;
+    }
+
+    .infoImg {
+        flex: 0 0 44px;
+        width: 44px;
+        font-size: 32px;
+    }
+
+    .infoText h6 {
+        font-size: 16px;
+    }
+
+    .infoText p {
+        font-size: 0.9rem;
+    }
+
+    .productTitle,
+    .reviewTitle {
+        font-size: 1.4rem;
+    }
+
+    .productTitle {
+        padding-bottom: 3vh;
+    }
+
+    .productCard {
+        height: auto;
+    }
+
+    .productName,
+    .price {
+        font-size: 1rem;
+    }
+
+    .pButton {
+        height: 56px;
+        font-size: 1.3rem;
+    }
+
+    #review {
+        margin-top: 12vh;
+        margin-bottom: 12vh;
+    }
+
+    .reviewTitle {
+        padding-bottom: 4vh;
+    }
+
+    .reviewTitle p {
+        font-size: 1.2rem;
+    }
+
+    .reviewText {
+        padding: 20px;
+        font-size: 1rem;
+    }
+
+    .reviewProfile {
+        padding: 0 20px;
+    }
+
+    .colTop {
+        width: 100%;
+        height: auto;
+        padding: 0 16px 28px;
+    }
+
+    .colTop > img {
+        width: min(100%, 180px);
+        height: auto;
+        object-fit: contain;
+    }
+
+    .footerLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .footerLinks a {
+        font-size: 16px;
+    }
+}

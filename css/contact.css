@@ -1,0 +1,59 @@
+#contact {
+    scroll-margin-top: 20vh;
+}
+
+.contact {
+    margin: 170px 0;
+}
+
+.contactBanner {
+    margin: 0 280px;
+    position: relative;
+}
+
+.contactBanner img {
+    filter: grayscale(100%);
+}
+
+.contactBanner img {
+    border-radius: 32px;
+    transform: scaleX(-1);
+}
+
+
+.contactTitle {
+    position: absolute;
+    top: 70px;
+    left: 24px;
+    color: white;
+    font-size: 1.9rem;
+}
+
+.contactSub {
+    position: absolute;
+    width: 36vw;
+    top: 146px;
+    left: 24px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.contactButton {
+    position: absolute;
+    bottom: 150px;
+    left: 24px;
+    border: none;
+    background-color: white;
+    border-radius: 32px;
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 230px;
+    height: 50px;
+}
+
+.contactButton:hover {
+    cursor: pointer;
+    background-color: #ECECF5;
+
+}
