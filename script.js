@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "6281353055461";
+const WHATSAPP_NUMBER = "6281234567890";
 
 let currentProduct = { name: "", price: 0 };
 
